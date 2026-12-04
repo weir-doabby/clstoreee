@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "./shiksho-core.css";
+@import "./shiksho-lookbook.css";
+@import "./shiksho-game.css";
+
+@font-face {
+  font-family: "shiksho";
+  src:
+    url("/fonts/shiksho/fonts/shiksho.woff2?tjmyfv") format("woff2"),
+    url("/fonts/shiksho/fonts/shiksho.woff?tjmyfv") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Override mobile home transparent header properly */
+.mobile-home-header {
+  background: transparent;
+  border-color: transparent;
+}
+
+/* Clean custom utility helpers matching Shiksho UI */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

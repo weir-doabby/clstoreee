@@ -1,0 +1,292 @@
+@font-face {
+  font-family: 'shiksho';
+  /* WOFF2 first (10 Nov): half the bytes; WOFF stays for very old browsers. */
+  src: url('fonts/shiksho.woff2?tjmyfv') format('woff2'),
+       url('fonts/shiksho.woff?tjmyfv') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+[class^="fa-"], [class*=" fa-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'shiksho' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.fa-check-circle:before {
+  content: "\e94d";
+}
+.fa-clock:before {
+  content: "\e94a";
+}
+.fa-coffee:before {
+  content: "\e923";
+}
+.fa-sliders:before {
+  content: "\e927";
+}
+.fa-watch:before {
+  content: "\e94b";
+}
+.fa-bleach-do-not:before {
+  content: "\e950";
+}
+.fa-dryclean-do-not:before {
+  content: "\e951";
+}
+.fa-iron-low:before {
+  content: "\e952";
+}
+.fa-wash-gentle-30:before {
+  content: "\e953";
+}
+.fa-shiksho_full:before {
+  content: "\e94f";
+}
+.fa-size-guide-icon:before {
+  content: "\e94e";
+}
+.fa-user-register:before {
+  content: "\e94c";
+}
+.fa-circle-half-stroke:before {
+  content: "\e936";
+}
+.fa-arrows-rotate:before {
+  content: "\e937";
+}
+.fa-temperature-half:before {
+  content: "\e938";
+}
+.fa-jug-detergent:before {
+  content: "\e939";
+}
+.fa-dryer:before {
+  content: "\e93a";
+}
+.fa-washing-machine:before {
+  content: "\e93b";
+}
+.fa-shorts:before {
+  content: "\e93c";
+}
+.fa-shirt-long-sleeve:before {
+  content: "\e93d";
+}
+.fa-scarf:before {
+  content: "\e93e";
+}
+.fa-panties:before {
+  content: "\e93f";
+}
+.fa-jeans-straight:before {
+  content: "\e940";
+}
+.fa-jeans:before {
+  content: "\e941";
+}
+.fa-dress:before {
+  content: "\e942";
+}
+.fa-bra:before {
+  content: "\e943";
+}
+.fa-person-running-fast:before {
+  content: "\e944";
+}
+.fa-user-hoodie:before {
+  content: "\e945";
+}
+.fa-scissors:before {
+  content: "\e946";
+}
+.fa-shirt-tank-top:before {
+  content: "\e947";
+}
+.fa-shirt:before {
+  content: "\e948";
+}
+.fa-temperature-list:before {
+  content: "\e949";
+}
+.fa-getpwa:before {
+  content: "\e935";
+}
+.fa-pwa:before {
+  content: "\e934";
+}
+.fa-socks:before {
+  content: "\e930";
+}
+.fa-spider-web:before {
+  content: "\e931";
+}
+.fa-bat:before {
+  content: "\e932";
+}
+.fa-ghost:before {
+  content: "\e933";
+}
+.fa-angle-down:before {
+  content: "\e92d";
+}
+.fa-angle-right:before {
+  content: "\e92e";
+}
+.fa-angle-up:before {
+  content: "\e92f";
+}
+.fa-grip-lines:before {
+  content: "\e928";
+}
+.fa-bracket-round-right:before {
+  content: "\e929";
+}
+.fa-bracket-round:before {
+  content: "\e92a";
+}
+.fa-bracket-square-right:before {
+  content: "\e92b";
+}
+.fa-bracket-square:before {
+  content: "\e92c";
+}
+.fa-arrow-left:before {
+  content: "\e924";
+}
+.fa-qrcode:before {
+  content: "\e925";
+}
+.fa-calendar-days:before {
+  content: "\e926";
+}
+.fa-google-play:before {
+  content: "\e900";
+}
+.fa-basket-shopping-simple:before {
+  content: "\e901";
+}
+.fa-whatsapp:before {
+  content: "\e902";
+}
+.fa-bars-filter:before {
+  content: "\e903";
+}
+.fa-angle-left:before {
+  content: "\e904";
+}
+.fa-rotate-left:before {
+  content: "\e905";
+}
+.fa-truck-fast:before {
+  content: "\e906";
+}
+.fa-seal:before {
+  content: "\e907";
+}
+.fa-heart:before {
+  content: "\e908";
+}
+.fa-crown:before {
+  content: "\e909";
+}
+.fa-credit-card:before {
+  content: "\e90a";
+}
+.fa-award:before {
+  content: "\e90b";
+}
+.fa-asterisk:before {
+  content: "\e90c";
+}
+.fa-bag-shopping:before {
+  content: "\e90d";
+}
+.fa-user-large:before {
+  content: "\e90e";
+}
+.fa-app-store-ios:before {
+  content: "\e90f";
+}
+.fa-apple:before {
+  content: "\e910";
+}
+.fa-telegram:before {
+  content: "\e911";
+}
+.fa-instagram:before {
+  content: "\e912";
+}
+.fa-shiksho_type:before {
+  content: "\e913";
+}
+.fa-magnifying-glass:before {
+  content: "\e914";
+}
+.fa-wreath-laurel:before {
+  content: "\e915";
+}
+.fa-strawberry:before {
+  content: "\e916";
+}
+.fa-rocket-launch:before {
+  content: "\e917";
+}
+.fa-fire:before {
+  content: "\e918";
+}
+.fa-bird:before {
+  content: "\e919";
+}
+.fa-award-simple:before {
+  content: "\e91a";
+}
+.fa-sparkles:before {
+  content: "\e91b";
+}
+.fa-registered:before {
+  content: "\e91c";
+}
+.fa-phone:before {
+  content: "\e91d";
+}
+.fa-newspaper:before {
+  content: "\e91e";
+}
+.fa-bell {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+}
+.fa-bell:before {
+  content: "";
+  display: block;
+  width: 1em;
+  height: 1em;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M12 22a2.4 2.4 0 0 0 2.4-2.4h-4.8A2.4 2.4 0 0 0 12 22Zm8-6.4V10a8 8 0 0 0-6.4-7.84V1.6a1.6 1.6 0 1 0-3.2 0v.56A8 8 0 0 0 4 10v5.6L2.4 17.2v.8h19.2v-.8Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M12 22a2.4 2.4 0 0 0 2.4-2.4h-4.8A2.4 2.4 0 0 0 12 22Zm8-6.4V10a8 8 0 0 0-6.4-7.84V1.6a1.6 1.6 0 1 0-3.2 0v.56A8 8 0 0 0 4 10v5.6L2.4 17.2v.8h19.2v-.8Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.fa-shiksho_face:before {
+  content: "\e91f";
+}
+.fa-beauty:before {
+  content: "\e920";
+}
+.fa-self-confidence:before {
+  content: "\e921";
+}
+.fa-heart_fill:before {
+  content: "\e922";
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "accessories-women",
+    "name": "اکسسوری",
+    "count": 42,
+    "image": "https://api.shiksho.co/media/category-backgrounds/accessories_cat_f4bee884.jpg"
+  },
+  {
+    "slug": "accessories-women/jewelry",
+    "name": "زیورآلات",
+    "count": 2,
+    "image": "https://api.shiksho.co/media/category-backgrounds/women_cat_55c44d5e.jpg"
+  },
+  {
+    "slug": "healthandbeauty",
+    "name": "بهداشت و زیبایی",
+    "count": 36,
+    "image": "https://api.shiksho.co/media/category-backgrounds/beauty_cat_b4b3e102.jpg"
+  },
+  {
+    "slug": "women",
+    "name": "خانم ها",
+    "count": 190,
+    "image": "https://api.shiksho.co/media/category-backgrounds/women_cat_55c44d5e.jpg"
+  },
+  {
+    "slug": "women/blazer",
+    "name": "کت و بلیزر",
+    "count": 3,
+    "image": "https://api.shiksho.co/media/category-backgrounds/cropcoat_gracie_7cc20451.jpg"
+  },
+  {
+    "slug": "women/cloths",
+    "name": "لباس ها",
+    "count": 179,
+    "image": "https://api.shiksho.co/media/category-backgrounds/women_cat_55c44d5e.jpg"
+  },
+  {
+    "slug": "women/cloths/hoodie-pullover",
+    "name": "هودی و پلیور",
+    "count": 6,
+    "image": "https://api.shiksho.co/media/category-backgrounds/hoodies_62ca113d.jpg"
+  },
+  {
+    "slug": "women/cloths/long-sleeve-women",
+    "name": "بلوز زنانه",
+    "count": 50,
+    "image": "https://api.shiksho.co/media/category-backgrounds/blouze_4e93b7d8.jpg"
+  },
+  {
+    "slug": "women/cloths/longsleeves",
+    "name": "بلوز آستین بلند",
+    "count": 31,
+    "image": "https://api.shiksho.co/media/category-backgrounds/blouze_04cd5174.jpg"
+  },
+  {
+    "slug": "women/cloths/sets",
+    "name": "ست ها",
+    "count": 3,
+    "image": "https://api.shiksho.co/media/category-backgrounds/sets_d2abf544.jpg"
+  },
+  {
+    "slug": "women/cloths/shorts_and_skirt",
+    "name": "دامن و شلوارک",
+    "count": 18,
+    "image": "https://api.shiksho.co/media/category-backgrounds/shorts_1febe3b7.jpg"
+  },
+  {
+    "slug": "women/cloths/tops",
+    "name": "تاپ ها",
+    "count": 55,
+    "image": "https://api.shiksho.co/media/category-backgrounds/tops_cat_864de5f0.jpg"
+  },
+  {
+    "slug": "women/cloths/trousers-leggings",
+    "name": "شلوار و لگ",
+    "count": 30,
+    "image": "https://api.shiksho.co/media/category-backgrounds/pants_cat_67b480bb.jpg"
+  },
+  {
+    "slug": "women/cloths/turtleneck",
+    "name": "یقه اسکی",
+    "count": 5,
+    "image": "https://api.shiksho.co/media/category-backgrounds/email_2-1_2978457c.jpg"
+  },
+  {
+    "slug": "women/cloths/wtshirt",
+    "name": "تی شرت آستین کوتاه",
+    "count": 23,
+    "image": "https://api.shiksho.co/media/category-backgrounds/shirts_cat_f9196ed1.jpg"
+  },
+  {
+    "slug": "women/scarf",
+    "name": "شال و روسری",
+    "count": 1,
+    "image": "https://api.shiksho.co/media/category-backgrounds/E928E694-9C6A-4452-AC58-672B436F2034_e0226f98.jpeg"
+  },
+  {
+    "slug": "women/sportwaer",
+    "name": "پوشاک ورزشی",
+    "count": 5,
+    "image": "https://api.shiksho.co/media/category-backgrounds/sports_cat_9dda47da.jpg"
+  }
+]

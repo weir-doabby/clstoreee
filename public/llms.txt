@@ -1,0 +1,19 @@
+# شیک‌شو (Shiksho)
+
+> شیک شو از سال ۱۳۹۲ در حوزه تولید لباس زنانه فعالیت می‌کند. هر فصل ترندهای رنگی و مدل‌های روز دنیا را رصد و تحلیل می‌کنیم تا آنچه با سلیقه و فرهنگ ایرانی تناسب دارد، با بالاترین استانداردهای کیفی تولید و عرضه شود.
+
+## Delivery
+- ارسال از طریق پست: 249,000 toman (زمان تحویل ۴ الی ۷ روز کاری)
+- ارسال رایگان برای سفارش‌های بالای ۸٬۰۰۰٬۰۰۰ تومان
+
+## Store pages
+- Shop: /shop/
+- Categories: /product-category/
+- Game (Lucky Wheel & Mystery Boxes): /game/
+- Mag: /mag/
+- Story: /our-story/
+- Contact & FAQ: /contactus/
+- Care Guide: /care-guide/
+- Return Policy: /rp/
+- Terms: /terms/
+- Privacy: /privacy-p/

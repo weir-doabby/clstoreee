@@ -1,0 +1,12 @@
+User-Agent: *
+Allow: /
+Allow: /llms.txt
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my/
+Disallow: /sign-in/
+Disallow: /wishlist/
+Disallow: /order-received/
+Disallow: /api/
+
+Sitemap: /sitemap.xml
