@@ -43,6 +43,7 @@ export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [drawerSubId, setDrawerSubId] = useState<number | null>(null);
   const [logoIntroDone, setLogoIntroDone] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
   const searchDialogRef = useRef<HTMLDialogElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
@@ -51,6 +52,13 @@ export function Header() {
   useEffect(() => {
     const t = window.setTimeout(() => setLogoIntroDone(true), 1200);
     return () => window.clearTimeout(t);
+  }, []);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 36);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
   // Close menus on route change
@@ -114,11 +122,11 @@ export function Header() {
   };
 
   return (
-    <header className="site-header z-50">
+    <header className={`site-header z-50 ${scrolled ? 'is-scrolled' : ''}`}>
       {/* MOBILE HEADER */}
       <div
         className={`site-header-mobile floating-nav-mobile ${
-          isHome ? 'mobile-home-header' : ''
+          isHome ? 'mobile-home-header has-dark-backdrop' : ''
         }`}
       >
         <div className="floating-mobile-side">
@@ -313,7 +321,10 @@ export function Header() {
           <nav className="flex min-w-0 flex-wrap items-center gap-0.5" aria-label="منوی اصلی">
             {HEADER_NAV_ITEMS.map((item) =>
               item.children ? (
-                <div key={item.id} className="site-mega">
+                <div
+                  key={item.id}
+                  className={`site-mega ${openMegaId === item.id ? 'is-open' : ''}`}
+                >
                   <button
                     type="button"
                     className="site-header-link floating-menu-trigger"

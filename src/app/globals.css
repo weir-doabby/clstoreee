@@ -19,6 +19,47 @@
   border-color: transparent;
 }
 
+/* Swatch overflow pill readability across light & dark modes */
+.swatch-dot--extra {
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  font-size: 10px;
+  font-weight: 500;
+  width: auto !important;
+  min-width: 22px;
+  padding: 0 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* PDP gallery photo controls contrast over light or dark apparel photos */
+.pdp-album-count {
+  background: rgba(255, 255, 255, 0.88);
+  color: #111111;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 9999px;
+  padding: 4px 10px;
+  backdrop-filter: blur(6px);
+}
+
+.pdp-stage-nav {
+  background: rgba(255, 255, 255, 0.88) !important;
+  color: #111111 !important;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(6px);
+}
+
+/* Keep wheel compact inside desktop fold */
+@media (min-width: 768px) {
+  .wh-wrap {
+    width: min(72vw, 340px, 45svh);
+    margin: 22px auto 12px;
+  }
+}
+
 /* Clean custom utility helpers matching Shiksho UI */
 .scrollbar-hide::-webkit-scrollbar {
   display: none;

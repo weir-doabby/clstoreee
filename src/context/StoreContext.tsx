@@ -145,11 +145,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     setMounted(true);
     try {
       const savedTheme = localStorage.getItem('shiksho_theme') as 'light' | 'dark' | null;
-      const prefersDark =
-        typeof window !== 'undefined' &&
-        window.matchMedia &&
-        window.matchMedia('(prefers-color-scheme: dark)').matches;
-      const resolved = savedTheme || (prefersDark ? 'dark' : 'light');
+      const resolved = savedTheme === 'dark' ? 'dark' : 'light';
       setTheme(resolved);
       if (resolved === 'dark') {
         document.documentElement.setAttribute('data-theme', 'dark');

@@ -355,7 +355,7 @@ export function ProductDetailClient({
                     }}
                   >
                     <span
-                      className={`swatch-dot ${sw.isLight ? 'swatch-dot--light' : ''} ${
+                      className={`swatch-dot pointer-events-none ${sw.isLight ? 'swatch-dot--light' : ''} ${
                         selectedColor === sw.name ? 'swatch-dot--selected' : ''
                       }`}
                       style={
