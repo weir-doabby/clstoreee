@@ -1,8 +1,13 @@
 import type { MetadataRoute } from 'next';
 import { getAllCategories, getAllProducts } from '@/lib/catalog';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://shiksho.co';
+  const baseUrl =
+    process.env.GITHUB_PAGES === 'true'
+      ? 'https://weir-doabby.github.io/clstoreee'
+      : 'https://shiksho.co';
   const staticRoutes = [
     '',
     '/shop/',

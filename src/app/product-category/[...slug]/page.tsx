@@ -7,6 +7,12 @@ import {
 } from '@/lib/catalog';
 import { CatalogBrowser } from '@/components/CatalogBrowser';
 
+export function generateStaticParams() {
+  return getAllCategories().map((c) => ({
+    slug: c.slug.split('/').filter(Boolean),
+  }));
+}
+
 export async function generateMetadata({
   params,
 }: {

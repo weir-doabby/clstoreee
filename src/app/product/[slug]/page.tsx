@@ -1,8 +1,12 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { getProductBySlug, getRelatedProducts } from '@/lib/catalog';
+import { getAllProducts, getProductBySlug, getRelatedProducts } from '@/lib/catalog';
 import { ProductDetailClient } from '@/components/ProductDetailClient';
+
+export function generateStaticParams() {
+  return getAllProducts().map((p) => ({ slug: p.slug }));
+}
 
 export async function generateMetadata({
   params,

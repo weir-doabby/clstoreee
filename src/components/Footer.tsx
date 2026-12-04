@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { MessageSquareWarning, X } from 'lucide-react';
 import { ShikshoLogo } from '@/components/Icons';
 import { useStore } from '@/context/StoreContext';
+import { withBase } from '@/lib/paths';
 
 export function Footer() {
   const pathname = usePathname();
@@ -29,18 +30,11 @@ export function Footer() {
     if (!message.trim()) return;
     setSubmitting(true);
     try {
-      await fetch('/api/feedback/', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          kind,
-          message,
-          contact,
-          path: pathname,
-        }),
-      });
+      const existing = JSON.parse(localStorage.getItem('shiksho_feedback') || '[]');
+      existing.push({ kind, message, contact, path: pathname, at: new Date().toISOString() });
+      localStorage.setItem('shiksho_feedback', JSON.stringify(existing));
     } catch {
-      // ignore offline
+      // ignore storage errors
     }
     setSubmitting(false);
     setMessage('');
@@ -155,7 +149,7 @@ export function Footer() {
                         <img
                           width={55}
                           height={71}
-                          src="/badges/enamad-v1.svg"
+                          src={withBase('/badges/enamad-v1.svg')}
                           alt="نماد اعتماد"
                           style={{ cursor: 'pointer' }}
                         />
@@ -171,7 +165,7 @@ export function Footer() {
                         href="/our-story/iso106682010/"
                       >
                         <img
-                          src="/badges/iso-10668-v1.svg"
+                          src={withBase('/badges/iso-10668-v1.svg')}
                           title="ISO 10668:2010 certified"
                           alt="ISO 10668:2010 certified"
                           style={{ height: '55px', width: 'auto' }}

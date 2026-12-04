@@ -3,6 +3,12 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { MAG_ARTICLES } from '@/data/storefront';
 
+export function generateStaticParams() {
+  return MAG_ARTICLES.filter((a) => a.href.startsWith('/mag/')).map((a) => ({
+    slug: a.slug,
+  }));
+}
+
 export default async function MagArticleDetailPage({
   params,
 }: {

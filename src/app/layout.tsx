@@ -7,6 +7,7 @@ import { Footer } from '@/components/Footer';
 import { BottomNav } from '@/components/BottomNav';
 import { CartDrawer } from '@/components/CartDrawer';
 import { QuickAddModal } from '@/components/QuickAddModal';
+import { withBase } from '@/lib/paths';
 
 export const metadata: Metadata = {
   title: {
@@ -16,13 +17,13 @@ export const metadata: Metadata = {
   description:
     'شیک شو از سال ۱۳۹۲ در حوزه تولید لباس زنانه فعالیت می‌کند. هر فصل ترندهای رنگی و مدل‌های روز دنیا را رصد و تحلیل می‌کنیم تا آنچه با سلیقه و فرهنگ ایرانی تناسب دارد، با بالاترین استانداردهای کیفی تولید و عرضه شود.',
   applicationName: 'شیک‌شو',
-  manifest: '/manifest.webmanifest',
+  manifest: withBase('/manifest.webmanifest'),
   icons: {
     icon: [
-      { url: '/favicon.ico', sizes: '48x48', type: 'image/x-icon' },
-      { url: '/icons/ss/icon-512.png', sizes: '512x512', type: 'image/png' },
+      { url: withBase('/favicon.ico'), sizes: '48x48', type: 'image/x-icon' },
+      { url: withBase('/icons/ss/icon-512.png'), sizes: '512x512', type: 'image/png' },
     ],
-    apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
+    apple: [{ url: withBase('/apple-icon.png'), sizes: '180x180', type: 'image/png' }],
   },
   appleWebApp: {
     capable: true,
@@ -48,9 +49,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fa" dir="rtl" className="h-full antialiased" suppressHydrationWarning>
-      <head>
-        <link rel="stylesheet" href="/fonts/shiksho/style.css" />
-      </head>
       <body className="page-with-nav flex min-h-full flex-col bg-background text-foreground">
         <StoreProvider>
           <AnnouncementBar />

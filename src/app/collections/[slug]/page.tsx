@@ -3,6 +3,10 @@ import { COLLECTION_META } from '@/data/storefront';
 import { getAllProducts, getProductsByCollection } from '@/lib/catalog';
 import { CatalogBrowser } from '@/components/CatalogBrowser';
 
+export function generateStaticParams() {
+  return Object.keys(COLLECTION_META).map((slug) => ({ slug }));
+}
+
 export default async function CollectionPage({
   params,
 }: {
